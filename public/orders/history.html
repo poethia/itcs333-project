@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My orders — Campus Marketplace</title>
+  <link rel="stylesheet" href="orders.css">
+</head>
+<body data-page="history">
+  <header>
+    <h1>Campus Marketplace</h1>
+    <nav>
+      <a href="/index.html">Products</a>
+      <a href="index.html">Checkout</a>
+      <a href="history.html">My orders</a>
+    </nav>
+  </header>
+  <main>
+    <div id="error-banner" class="error-banner" role="alert"></div>
+    <h2>My orders</h2>
+    <div id="notice" class="notice" style="display:none" role="status"></div>
+    <table>
+      <thead>
+        <tr><th>Order</th><th>Date</th><th class="num">Total</th><th></th></tr>
+      </thead>
+      <tbody id="orders-body"></tbody>
+    </table>
+  </main>
+  <script src="/app.js"></script>
+  <script src="orders.js"></script>
+</body>
+</html>
