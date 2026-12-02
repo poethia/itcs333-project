@@ -5,28 +5,58 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Campus Marketplace</title>
   <style>
-    body { font-family: Arial, sans-serif; margin: 0; }
-    header { padding: 16px 24px; border-bottom: 2px solid #1a4f8a; }
-    main { padding: 24px; }
-    .error-banner { background: #fdecea; color: #b71c1c; border: 1px solid #f5c6c0;
-      padding: 10px 14px; border-radius: 4px; margin: 12px 0; display: none; }
-    .products { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .card { border: 1px solid #ccc; border-radius: 6px; padding: 12px; }
+    /* Same blue theme as the account pages (public/auth/auth.css). */
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f2f7fd; color: #233e63; font-family: Arial, sans-serif; }
+    a { color: #3565a3; }
+    header { padding: 24px 6%; border-bottom: 1px solid #d6e4f5; display: flex;
+      justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+    header .brand { font-size: 20px; font-weight: bold; text-decoration: none; color: #233e63; }
+    header nav { display: flex; gap: 22px; flex-wrap: wrap; font-size: 14px; }
+    header nav a { text-decoration: none; font-weight: bold; }
+    header nav a:hover { text-decoration: underline; }
+    main { max-width: 1040px; margin: 48px auto; padding: 0 24px; }
+    .eyebrow { font-size: 12px; letter-spacing: 2px; font-weight: bold; color: #3565a3; }
+    h1 { font-size: 42px; line-height: 1.15; letter-spacing: -1px; margin: 12px 0; }
+    .lead { line-height: 1.8; color: #586f8d; margin: 0 0 36px; }
+    h2 { margin: 0 0 20px; }
+    .error-banner { background: #fff0ed; color: #893421; padding: 12px; border-radius: 8px;
+      line-height: 1.5; margin-bottom: 18px; display: none; }
+    .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+    .card { background: #fff; border: 1px solid #d8e5f5; border-radius: 20px; padding: 24px;
+      box-shadow: 0 12px 40px rgba(60, 105, 165, 0.08); }
+    .card h3 { margin: 0 0 10px; font-size: 18px; overflow-wrap: anywhere; }
+    .card p { margin: 0; font-size: 20px; font-weight: bold; color: #3565a3; }
+    footer { text-align: center; padding: 24px; color: #586f8d; font-size: 13px; }
+    @media (max-width: 700px) {
+      h1 { font-size: 32px; }
+      main { margin: 24px auto; }
+      header { font-size: 14px; }
+    }
   </style>
 </head>
 <body>
-  <nav aria-label="Account"><a href="/auth/index.html">My account</a> · <a href="/auth/login.html">Sign in</a> · <a href="/auth/register.html">Register</a> · <a href="/cart/index.html">Your cart</a> · <a href="/orders/history.html">My orders</a></nav>
   <header>
-    <h1>Campus Marketplace</h1>
-    <nav id="nav"></nav>
+    <a class="brand" href="/index.html">Campus Marketplace</a>
+    <nav aria-label="Main">
+      <a href="/auth/index.html">My account</a>
+      <a href="/auth/login.html">Sign in</a>
+      <a href="/auth/register.html">Register</a>
+      <a href="/cart/index.html">Your cart</a>
+      <a href="/orders/history.html">My orders</a>
+    </nav>
   </header>
   <main>
+    <span class="eyebrow">CAMPUS MARKETPLACE / SHOP</span>
+    <h1>Shop on campus.</h1>
+    <p class="lead">Browse what's available, add items to your cart and place your order.</p>
     <div id="error-banner" class="error-banner" role="alert"></div>
     <section id="app">
       <h2>Products</h2>
       <div id="product-list" class="products"></div>
     </section>
   </main>
+  <footer>Made for your campus community.</footer>
   <script src="app.js"></script>
 </body>
 </html>
