@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalog</title>
+    <link rel="stylesheet" href="catalog.css">
+<link rel="stylesheet" href="/site.css"></head>
+<body>
+
+    <header class="site-header"><a class="site-brand" href="/">Campus Marketplace<small>STUDENT ESSENTIALS</small></a><nav aria-label="Main navigation"><a href="/">Home</a><a href="/catalog/">Products</a><a href="/cart/">Your cart</a><a href="/auth/">My account</a></nav></header>
+
+    <main>
+        <p class="site-eyebrow">STUDENT ESSENTIALS</p><h2>Our Products</h2><p>Find books, stationery and tech for campus life.</p><p id="cart-status" role="status"></p>
+
+        <div class="filters">
+            <input type="search" id="search"
+                   placeholder="Search products...">
+
+            <select id="category">
+                <option value="">All Categories</option>
+            </select>
+        </div>
+
+        <p id="message" role="status"></p>
+        <div id="products"></div>
+
+        <dialog id="details">
+            <div id="productDetails"></div>
+            <button id="closeDetails">Close</button>
+        </dialog>
+    </main><footer>Campus Marketplace · Student essentials</footer>
+
+    <script src="/app.js"></script>
+    <script src="catalog.js"></script>
+
+</body>
+</html>

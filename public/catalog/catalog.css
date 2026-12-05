@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f6fa;
+    color: #243247;
+}
+
+header {
+    background: #1a4f8a;
+    color: white;
+    padding: 25px 40px;
+}
+
+header h1 {
+    margin: 0 0 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+h2 {
+    color: #1a4f8a;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input {
+    flex: 1;
+    min-width: 180px;
+}
+
+#products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 8px #0000000d;
+}
+
+.product-icon {
+    background: #e8eff8;
+    text-align: center;
+    font-size: 45px;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.price {
+    color: #1a4f8a;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.stock {
+    color: #287d45;
+}
+
+button {
+    background: #1a4f8a;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.product button {
+    width: 100%;
+}
+
+button:hover {
+    background: #12365e;
+}
+
+dialog {
+    border: none;
+    border-radius: 12px;
+    padding: 30px;
+    width: min(400px, 90%);
+}
+
+dialog::backdrop {
+    background: #00000066;
+}
